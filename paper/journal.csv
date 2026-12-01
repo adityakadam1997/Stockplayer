@@ -377,3 +377,8 @@ run_date,symbol,signal_timestamp,setup_id,direction,entry_price,stop_price,targe
 2026-11-26,BHARTIARTL,2026-11-26T00:00:00+05:30,setup1_discovery,short,2102.5,2134.2666,2107.0,0.0,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
 2026-11-26,HDFCBANK,2026-11-26T00:00:00+05:30,setup1_discovery,long,862.0,821.05,870.0975216284054,0.19774167590733527,failed_rr,"retest of band_upper_1 after accepted_above, target=session extreme high | target_recomputed_at_signal | stop_floor_applied"
 2026-11-26,SBIN,2026-11-26T00:00:00+05:30,setup1_discovery,short,1136.65,1150.6250249999998,1132.0,0.3327364351763364,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-11-27,AXISBANK,2026-11-27T00:00:00+05:30,setup1_discovery,short,1380.1,1408.40385,1401.3,0.0,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-11-27,BHARTIARTL,2026-11-27T00:00:00+05:30,setup1_discovery,short,2067.9,2103.55125,2097.1,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-11-27,LT,2026-11-27T00:00:00+05:30,setup1_discovery,short,4108.5,4155.776849999999,4105.0,0.07403200509340307,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-11-27,MARUTI,2026-11-27T00:00:00+05:30,setup1_discovery,short,13765.0,14067.029999999999,13912.0,0.0,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-11-27,SBIN,2026-11-27T00:00:00+05:30,setup1_discovery,short,1123.9,1148.07375,1131.2,0.0,failed_trend_filter,"retest of band_lower_1 after accepted_below, target=session extreme low"
