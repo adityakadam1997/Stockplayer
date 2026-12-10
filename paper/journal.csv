@@ -412,3 +412,5 @@ run_date,symbol,signal_timestamp,setup_id,direction,entry_price,stop_price,targe
 2026-12-04,LT,2026-12-04T00:00:00+05:30,setup4_bounce,short,4110.7,4150.074,4119.556138315878,0.0,suppressed_short,"bounce off vwap after touch, target=1st deviation band"
 2026-12-04,MARUTI,2026-12-04T00:00:00+05:30,setup4_bounce,short,13521.0,13630.812,13552.145733223057,0.0,wide_band_guard,"bounce off vwap after touch, target=1st deviation band"
 2026-12-04,MARUTI,2026-12-04T00:00:00+05:30,setup1_discovery,short,13521.0,13630.812,13557.0,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-09,AXISBANK,2026-12-09T00:00:00+05:30,setup1_discovery,short,1418.3,1443.5213999999999,1427.0,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-09,BHARTIARTL,2026-12-09T00:00:00+05:30,setup1_discovery,short,2030.9,2061.53025,2033.1,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
