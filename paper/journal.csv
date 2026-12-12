@@ -422,3 +422,6 @@ run_date,symbol,signal_timestamp,setup_id,direction,entry_price,stop_price,targe
 2026-12-10,RELIANCE,2026-12-10T00:00:00+05:30,setup4_bounce,short,1278.8,1324.16175,1302.0958293246576,0.0,wide_band_guard,"bounce off vwap after touch, target=1st deviation band"
 2026-12-10,RELIANCE,2026-12-10T00:00:00+05:30,setup1_discovery,short,1278.8,1324.16175,1321.0,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
 2026-12-10,TCS,2026-12-10T00:00:00+05:30,setup3_return,short,2670.1,2702.7507,2662.3997126761406,0.23583835335411868,failed_trend_filter,"primary: retest of the broken band from inside, holds, toward vwap"
+2026-12-11,MARUTI,2026-12-11T00:00:00+05:30,setup3_return,long,13750.0,13488.2525,13637.169945665466,0.0,invalid_geometry,"primary: retest of the broken band from inside, holds, toward vwap"
+2026-12-11,SBIN,2026-12-11T00:00:00+05:30,setup4_bounce,long,1141.0,1118.6404,1133.8123936538718,0.0,invalid_geometry,"bounce off vwap after touch, target=1st deviation band"
+2026-12-11,SBIN,2026-12-11T00:00:00+05:30,setup1_discovery,long,1141.0,1108.3000000000002,1181.6,1.2415902140672823,failed_rr,"retest of band_upper_1 after accepted_above, target=session extreme high | target_recomputed_at_signal | stop_floor_applied"
