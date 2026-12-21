@@ -1,10 +1,24 @@
 {
   "capital": 300000.0,
-  "last_processed_date": "2026-12-17",
-  "last_weekly_summary_date": "2026-12-18",
+  "last_processed_date": "2026-12-18",
+  "last_weekly_summary_date": "2026-12-22",
   "open_positions": {},
   "paper_start_date": "2026-07-17",
-  "pending_orders": {},
+  "pending_orders": {
+    "TATASTEEL": {
+      "acceptance_streak_at_entry": 3,
+      "condition_at_entry": "accepted_above",
+      "direction": "long",
+      "entry_price": 163.04,
+      "notes": "retest of band_upper_1 after accepted_above, target=session extreme high | target_recomputed_at_signal | stop_floor_applied",
+      "rr_ratio": 4.526496565260071,
+      "setup_id": "setup1_discovery",
+      "stop_price": 158.964,
+      "symbol": "TATASTEEL",
+      "target_price": 181.49,
+      "timestamp": "2026-12-18T00:00:00+05:30"
+    }
+  },
   "realized_pnl": -15047.873955352807,
   "trade_count": 8
 }
