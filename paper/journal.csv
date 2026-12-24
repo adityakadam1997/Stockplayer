@@ -454,3 +454,5 @@ run_date,symbol,signal_timestamp,setup_id,direction,entry_price,stop_price,targe
 2026-12-18,LT,2026-12-18T00:00:00+05:30,setup1_discovery,long,4324.8,4215.3,4357.9,0.30228310502282607,failed_rr,"retest of band_upper_1 after accepted_above, target=session extreme high | target_recomputed_at_signal | stop_floor_applied"
 2026-12-18,RELIANCE,2026-12-18T00:00:00+05:30,setup3_return,long,1246.0,1238.5804,1257.6256761858128,1.5668871887720255,failed_trend_filter,"primary: retest of the broken band from inside, holds, toward vwap"
 2026-12-18,TATASTEEL,2026-12-18T00:00:00+05:30,setup1_discovery,long,163.04,158.964,181.49,4.526496565260071,executed_pending,"retest of band_upper_1 after accepted_above, target=session extreme high | target_recomputed_at_signal | stop_floor_applied"
+2026-12-23,KOTAKBANK,2026-12-23T00:00:00+05:30,setup1_discovery,short,510.6,516.608175,511.65,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-23,TATASTEEL,2026-12-23T00:00:00+05:30,setup1_discovery,short,159.32,160.56024,159.27,0.0403147777849311,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
