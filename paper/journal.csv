@@ -474,3 +474,8 @@ run_date,symbol,signal_timestamp,setup_id,direction,entry_price,stop_price,targe
 2026-12-30,MARUTI,2026-12-30T00:00:00+05:30,setup1_discovery,short,12802.0,13268.631,12881.0,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
 2026-12-30,SBIN,2026-12-30T00:00:00+05:30,setup1_discovery,short,1071.7,1093.24635,1078.0,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
 2026-12-30,TATASTEEL,2026-12-30T00:00:00+05:30,setup1_discovery,short,155.07,160.05998999999997,156.85,0.0,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-31,BHARTIARTL,2026-12-31T00:00:00+05:30,setup1_discovery,long,1962.0,1933.0330000000001,1974.9,0.4453343459799133,failed_trend_filter,"retest of band_upper_1 after accepted_above, target=session extreme high"
+2026-12-31,HINDUNILVR,2026-12-31T00:00:00+05:30,setup1_discovery,short,2122.0,2128.96395,2103.6,2.6421786486118526,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-31,ICICIBANK,2026-12-31T00:00:00+05:30,setup1_discovery,short,1623.8,1641.8204999999998,1612.0,0.6548097999500596,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-31,MARUTI,2026-12-31T00:00:00+05:30,setup1_discovery,short,12878.0,12966.48,12802.0,0.8589511754068758,suppressed_short,"retest of band_lower_1 after accepted_below, target=session extreme low"
+2026-12-31,RELIANCE,2026-12-31T00:00:00+05:30,setup3_return,long,1231.0,1212.5934000000002,1221.699824158274,0.0,failed_trend_filter,"primary: retest of the broken band from inside, holds, toward vwap"
